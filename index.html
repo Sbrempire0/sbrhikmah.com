@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f4ee">
+    <title>Waqya — Stories with sources</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Waqya home">
+          <span class="brand-mark" aria-hidden="true">و</span>
+          <span>waqya<span class="brand-period">.</span></span>
+        </a>
+        <div class="topbar-note"><span class="status-dot"></span><span id="source-note">Grounded in cited sources</span></div>
+        <label class="language-picker">
+          <span class="sr-only">Select language</span>
+          <select id="language">
+            <option value="en">English</option>
+            <option value="hi">हिन्दी</option>
+          </select>
+        </label>
+      </header>
+
+      <main>
+        <section class="intro">
+          <p class="eyebrow" id="eyebrow">THE ISLAMIC KNOWLEDGE LIBRARY</p>
+          <h1 id="headline">Every account,<br><em>with its sources.</em></h1>
+          <p class="intro-copy" id="intro-copy">Explore an event or hadith through a clear, structured breakdown—carefully separated from what the sources do not establish.</p>
+        </section>
+
+        <section class="search-panel" aria-label="Find an event">
+          <label for="event-search" class="search-label" id="search-label">Find a waqya</label>
+          <div class="search-row">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="event-search" type="search" autocomplete="off" placeholder="Try “Ghar-e-Thawr”" aria-label="Search Islamic events">
+            <kbd>/</kbd>
+          </div>
+          <div class="suggestions" id="suggestions" role="listbox" aria-label="Suggested events"></div>
+        </section>
+
+        <section class="content" aria-live="polite">
+          <div class="content-heading">
+            <div>
+              <p class="eyebrow" id="record-label">FEATURED BREAKDOWN</p>
+              <h2 id="record-title">Ghar-e-Thawr</h2>
+            </div>
+            <span class="source-pill"><span aria-hidden="true">✓</span> <span id="verified-label">SOURCE-CHECKED RECORD</span></span>
+          </div>
+
+          <div class="tabs" role="tablist" aria-label="Content type">
+            <button class="tab active" id="waqya-tab" role="tab" aria-selected="true" aria-controls="waqya-panel">Waqya breakdown</button>
+            <button class="tab" id="hadith-tab" role="tab" aria-selected="false" aria-controls="hadith-panel">Hadith card <span class="tab-count">01</span></button>
+          </div>
+
+          <div id="waqya-panel" class="panel" role="tabpanel" aria-labelledby="waqya-tab">
+            <div id="waqya-content"></div>
+          </div>
+          <div id="hadith-panel" class="panel hidden" role="tabpanel" aria-labelledby="hadith-tab">
+            <div id="hadith-content"></div>
+          </div>
+        </section>
+
+        <footer>
+          <span id="footer-copy">Respectful learning begins with trustworthy sourcing.</span>
+          <span class="footer-mark" aria-hidden="true">۞</span>
+        </footer>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
